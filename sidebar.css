@@ -1,0 +1,37 @@
+    .side-bar{
+      position: fixed;
+      top: 55px;
+      left: 0;
+      bottom: 0;
+      width: 72px;
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+     align-items: center;
+      z-index: 200;
+      padding-top: 17px;
+      justify-content: space-between;
+      padding-bottom: 70px;
+      }
+      .side-icon{
+      height: 24px;
+   text-align: center;
+   margin-bottom: 4px;
+    }
+    .side-text{
+      font-size: 10px;
+    color: rgb(14, 1, 1);
+  } 
+  .side-link:hover{
+    background-color: rgb(237, 228, 228);
+    cursor: pointer;
+  }
+.side-link{
+  padding-bottom: 12px;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  width: 72px;
+}
